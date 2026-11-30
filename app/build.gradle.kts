@@ -1,7 +1,7 @@
-plugins { id("com.android.application"); id("org.jetbrains.kotlin.android") }
+plugins { id("com.android.application") }
 android {
     namespace = "app.geminix"
-    compileSdk = 36
+    compileSdk = 37
     defaultConfig {
         applicationId = "app.geminix"
         minSdk = 26
@@ -11,7 +11,6 @@ android {
         ndk { abiFilters += listOf("arm64-v8a") }
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
-    kotlinOptions { jvmTarget = "17"; freeCompilerArgs += "-Xskip-metadata-version-check" }
     buildTypes { release { isMinifyEnabled = false; signingConfig = signingConfigs.getByName("debug") } }
     packaging { jniLibs { useLegacyPackaging = true } }
 }
