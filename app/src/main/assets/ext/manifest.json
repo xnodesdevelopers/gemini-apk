@@ -1,0 +1,7 @@
+{
+  "manifest_version": 2,
+  "name": "Gemini Native",
+  "version": "1.0",
+  "browser_specific_settings": { "gecko": { "id": "native@geminix.app" } },
+  "content_scripts": [{ "matches": ["https://gemini.google.com/*"], "js": ["content.js"], "run_at": "document_start" }]
+}
